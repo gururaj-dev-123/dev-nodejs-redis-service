@@ -1,0 +1,26 @@
+{
+  "name": "dev-nodejs-redis-service",
+  "version": "1.0.0",
+  "description": "This is sample code of nodejs service is integrated with redis cache db",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gururaj-dev-123/dev-nodejs-redis-service.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/gururaj-dev-123/dev-nodejs-redis-service/issues"
+  },
+  "homepage": "https://github.com/gururaj-dev-123/dev-nodejs-redis-service#readme",
+  "dependencies": {
+    "axios": "^1.13.4",
+    "express": "^5.2.1",
+    "redis": "^5.10.0"
+  }
+}
